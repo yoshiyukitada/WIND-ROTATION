@@ -199,7 +199,7 @@ function draw() {
     rotate(b.angle);
 
     stroke(0);
-    strokeWeight(20);
+    strokeWeight(7);
 
     line(
       -cellSize * 0.32,
